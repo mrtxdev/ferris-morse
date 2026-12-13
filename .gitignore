@@ -1,0 +1,10 @@
+# Rust / Cargo build artifacts
+/target/
+**/target/
+
+# Editor and operating system files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
