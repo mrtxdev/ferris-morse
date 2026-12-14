@@ -7,7 +7,7 @@ pub(super) fn render(app: &mut MorseApp, ctx: &egui::Context) {
     ctx.set_visuals(visuals(colors));
 
     egui::CentralPanel::default().show(ctx, |ui| {
-        render_header(ui, colors);
+        render_header(ui);
         render_direction(ui, app, colors);
         render_input(ui, app, colors);
         render_actions(ui, app, colors);
@@ -15,7 +15,7 @@ pub(super) fn render(app: &mut MorseApp, ctx: &egui::Context) {
     });
 }
 
-fn render_header(ui: &mut egui::Ui, colors: Palette) {
+fn render_header(ui: &mut egui::Ui) {
     ui.add_space(14.0);
     ui.horizontal(|ui| {
         ui.heading(egui::RichText::new("FERRIS MORSE").size(30.0).strong());

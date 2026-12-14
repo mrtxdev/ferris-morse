@@ -35,27 +35,27 @@ pub(crate) fn visuals(colors: Palette) -> egui::Visuals {
     visuals.extreme_bg_color = egui::Color32::from_rgb(12, 14, 18);
     visuals.faint_bg_color = colors.surface;
 
-    visuals.window_stroke = egui::Stroke::new(1.0, colors.border);
-    visuals.widgets.noninteractive.bg_stroke = egui::Stroke::new(1.0, colors.border);
-    visuals.widgets.noninteractive.fg_stroke = egui::Stroke::new(1.0, colors.text);
+    visuals.window_stroke = egui::Stroke::new(1.0_f32, colors.border);
+    visuals.widgets.noninteractive.bg_stroke = egui::Stroke::new(1.0_f32, colors.border);
+    visuals.widgets.noninteractive.fg_stroke = egui::Stroke::new(1.0_f32, colors.text);
 
     visuals.selection.bg_fill = colors.accent.gamma_multiply(0.35);
-    visuals.selection.stroke = egui::Stroke::new(1.5, colors.accent);
+    visuals.selection.stroke = egui::Stroke::new(1.5_f32, colors.accent);
 
     visuals.widgets.inactive.bg_fill = colors.surface;
     visuals.widgets.inactive.weak_bg_fill = colors.surface;
-    visuals.widgets.inactive.bg_stroke = egui::Stroke::new(1.0, colors.border);
-    visuals.widgets.inactive.fg_stroke = egui::Stroke::new(1.0, colors.text);
+    visuals.widgets.inactive.bg_stroke = egui::Stroke::new(1.0_f32, colors.border);
+    visuals.widgets.inactive.fg_stroke = egui::Stroke::new(1.0_f32, colors.text);
 
     visuals.widgets.hovered.bg_fill = colors.surface_hover;
     visuals.widgets.hovered.weak_bg_fill = colors.surface_hover;
-    visuals.widgets.hovered.bg_stroke = egui::Stroke::new(1.2, colors.accent);
-    visuals.widgets.hovered.fg_stroke = egui::Stroke::new(1.5, colors.text);
+    visuals.widgets.hovered.bg_stroke = egui::Stroke::new(1.2_f32, colors.accent);
+    visuals.widgets.hovered.fg_stroke = egui::Stroke::new(1.5_f32, colors.text);
 
     visuals.widgets.active.bg_fill = colors.accent;
     visuals.widgets.active.weak_bg_fill = colors.accent;
-    visuals.widgets.active.bg_stroke = egui::Stroke::new(1.0, colors.accent);
-    visuals.widgets.active.fg_stroke = egui::Stroke::new(1.5, colors.ink);
+    visuals.widgets.active.bg_stroke = egui::Stroke::new(1.0_f32, colors.accent);
+    visuals.widgets.active.fg_stroke = egui::Stroke::new(1.5_f32, colors.ink);
 
     let rounding = egui::CornerRadius::same(8);
     visuals.window_corner_radius = egui::CornerRadius::same(12);

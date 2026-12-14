@@ -9,8 +9,8 @@ WINDOWS_DIR="$ROOT_DIR/dist/windows"
 mkdir -p "$LINUX_DIR" "$WINDOWS_DIR"
 
 cargo build --release --manifest-path "$GUI_MANIFEST"
-cp "$ROOT_DIR/gui/target/release/gui" "$LINUX_DIR/ferris-morse"
-chmod +x "$LINUX_DIR/ferris-morse"
+cp "$ROOT_DIR/gui/target/release/gui" "$LINUX_DIR/ferris-morse-linux"
+chmod +x "$LINUX_DIR/ferris-morse-linux"
 
 if [[ "${1:-}" == "--all" || "${1:-}" == "--windows" ]]; then
   WINDOWS_TARGET="x86_64-pc-windows-gnu"
@@ -24,10 +24,10 @@ if [[ "${1:-}" == "--all" || "${1:-}" == "--windows" ]]; then
   fi
 
   cargo build --release --manifest-path "$GUI_MANIFEST" --target "$WINDOWS_TARGET"
-  cp "$ROOT_DIR/gui/target/$WINDOWS_TARGET/release/gui.exe" "$WINDOWS_DIR/ferris-morse.exe"
+  cp "$ROOT_DIR/gui/target/$WINDOWS_TARGET/release/gui.exe" "$WINDOWS_DIR/ferris-morse-windows.exe"
 fi
 
-echo "Linux executable: $LINUX_DIR/ferris-morse"
-if [[ -f "$WINDOWS_DIR/ferris-morse.exe" ]]; then
-  echo "Windows executable: $WINDOWS_DIR/ferris-morse.exe"
+echo "Linux executable: $LINUX_DIR/ferris-morse-linux"
+if [[ -f "$WINDOWS_DIR/ferris-morse-windows.exe" ]]; then
+  echo "Windows executable: $WINDOWS_DIR/ferris-morse-windows.exe"
 fi

@@ -2,6 +2,9 @@
 /target/
 **/target/
 
+# Release executables
+/dist/
+
 # Editor and operating system files
 *.swp
 *.swo
