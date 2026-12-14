@@ -61,7 +61,7 @@ cargo test --manifest-path codec/Cargo.toml
 
 ## Compilar executáveis
 
-O script de release cria os diretórios de saída e copia o executável compilado para `dist/`:
+O script de release cria os diretórios de saída e copia o executável compilado para `dist/`. Essa pasta é ignorada pelo Git; gere os binários localmente antes de anexá-los como assets de um GitHub Release:
 
 ```bash
 ./build-release.sh
